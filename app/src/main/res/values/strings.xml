@@ -1,0 +1,73 @@
+<resources>
+    <string name="app_name">VGet</string>
+    <string name="app_name_pro">VGet Pro</string>
+    <string name="app_subtitle">O melhor companheiro de vídeo</string>
+    <string name="tab_download">Download</string>
+    <string name="tab_downloads">Baixados</string>
+    <string name="shared_link_error">Não foi possível obter o link compartilhado.</string>
+
+    <string name="label_video_link">Link do vídeo</string>
+    <string name="hint_link_input">Cole o link</string>
+    <string name="button_download">BAIXAR VÍDEO</string>
+    <string name="button_download_another">BAIXAR OUTRO</string>
+    <string name="status_ready_to_download">Pronto para baixar</string>
+    <string name="title_processing_download">Processando Download</string>
+    <string name="status_video_on_the_way">Seu vídeo está a caminho</string>
+    <string name="status_processing">Processando...</string>
+    <string name="title_all_ready">Tudo pronto!</string>
+    <string name="status_download_finished">Download concluído!</string>
+
+    <string name="button_change_language">Mudar Idioma</string>
+    <string name="dialog_select_language_title">Selecionar Idioma</string>
+    <string name="language_portuguese">Português</string>
+    <string name="language_english">Inglês</string>
+    <string name="language_changed_toast">Idioma alterado. Reinicie o aplicativo.</string>
+
+    <string name="toast_enter_link_first">Cole um link primeiro!</string>
+    <string name="status_fetching_info">Buscando informações do vídeo...</string>
+    <string name="error_extraction_title">Erro ao extrair</string>
+    <string name="button_ok">OK</string>
+    <string name="error_no_suitable_format">Não foi possível encontrar formatos adequados com áudio.</string>
+    <string name="error_fetching_formats">Erro ao buscar formatos: %s</string>
+    <string name="error_unexpected">Erro inesperado: %s</string>
+    <string name="status_download_added_to_queue">Download adicionado à fila.</string>
+    <string name="toast_download_started">Download iniciado!</string>
+    <string name="toast_failure">Falha: %s</string>
+
+    <string name="button_cancel">Cancelar</string>
+    <string name="button_open_file">Abrir</string>
+    <string name="button_share_file">Compartilhar</string>
+    <string name="button_copy_title">Copiar</string>
+    <string name="button_delete_file">Excluir</string>
+    <string name="toast_file_not_found">Arquivo não encontrado: %s</string>
+    <string name="dialog_share_video_via">Compartilhar vídeo via</string>
+    <string name="toast_copy_title_success">Título copiado!</string>
+    <string name="status_completed">CONCLUÍDO</string>
+    <string name="empty_history_message">Ainda não há nada por aqui</string>
+
+    <string name="action_languages">Idiomas</string>
+    <string name="action_about_update">Sobre / Atualizar</string>
+    <string name="dialog_about_title">Sobre o VGet Pro</string>
+    <string name="app_version">Versão 2.0.15</string>
+    <string name="about_description">Desenvolvido para baixar vídeos com alta qualidade e otimização para redes sociais.</string>
+    <string name="button_check_update">Verificar Atualização</string>
+    <string name="button_close">Fechar</string>
+
+    <string name="about_developer">Powered by Diego Luis 2019/2026</string>
+    <string name="about_github">https://alientools.github.io/</string>
+    <string name="about_email">dl02071988@gmail.com</string>
+
+    <string name="status_downloading">Baixando…</string>
+    <string name="status_download_complete">Download concluído: %s</string>
+    <string name="toast_download_successful">Download concluído com sucesso! Salvo em: %s</string>
+    <string name="label_fast_download">Download rápido (Original)</string>
+    <string name="status_optimizing">Otimizando...</string>
+    <string name="status_merging">Unindo vídeo e áudio...</string>
+    <string name="toast_file_deleted">Arquivo deletado!</string>
+    <string name="error_delete_file">Não foi possível deletar o arquivo.</string>
+
+    <!-- Python Labels Keys -->
+    <string name="label_best_quality">Melhor Qualidade (MP4)</string>
+    <string name="label_manual_video">Baixar Vídeo (Manual)</string>
+    <string name="label_manual_photo">Baixar Foto (Original)</string>
+</resources>

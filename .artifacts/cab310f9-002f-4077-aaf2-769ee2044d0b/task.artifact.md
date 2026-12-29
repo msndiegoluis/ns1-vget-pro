@@ -1,0 +1,11 @@
+- [x] Corrigir erro de permissão [Errno 1]
+- [x] Configurar dependências do Jetpack Compose e Material 3
+- [x] Implementar UI Moderna VGet Pro
+- [x] Ativar Troca de Idioma Real
+- [x] Limpeza de Recursos Legados
+- [x] Melhorias de Compartilhamento e Tradução
+- [ ] Ativar suporte 32-bit e Downgrade Python (Fix Instalação)
+    - [/] Instalar Python 3.11 no Host (Feito pelo usuário)
+    - [ ] Atualizar `app/build.gradle.kts` com Python 3.11 e `armeabi-v7a`
+    - [ ] Incrementar `versionCode`
+    - [ ] Sincronizar e Validar Build

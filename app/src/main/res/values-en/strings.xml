@@ -1,0 +1,73 @@
+<resources>
+    <string name="app_name">VGet</string>
+    <string name="app_name_pro">VGet Pro</string>
+    <string name="app_subtitle">The ultimate video companion</string>
+    <string name="tab_download">Download</string>
+    <string name="tab_downloads">Downloads</string>
+    <string name="shared_link_error">Could not get shared link.</string>
+
+    <string name="label_video_link">Video link</string>
+    <string name="hint_link_input">Paste link</string>
+    <string name="button_download">DOWNLOAD VIDEO</string>
+    <string name="button_download_another">DOWNLOAD ANOTHER</string>
+    <string name="status_ready_to_download">Ready to download</string>
+    <string name="title_processing_download">Processing Download</string>
+    <string name="status_video_on_the_way">Your video is on the way</string>
+    <string name="status_processing">Processing...</string>
+    <string name="title_all_ready">All ready!</string>
+    <string name="status_download_finished">Download finished!</string>
+
+    <string name="button_change_language">Change Language</string>
+    <string name="dialog_select_language_title">Select Language</string>
+    <string name="language_portuguese">Portuguese</string>
+    <string name="language_english">English</string>
+    <string name="language_changed_toast">Language changed. Please restart the app.</string>
+
+    <string name="toast_enter_link_first">Paste a link first!</string>
+    <string name="status_fetching_info">Fetching video info...</string>
+    <string name="error_extraction_title">Extraction Error</string>
+    <string name="button_ok">OK</string>
+    <string name="error_no_suitable_format">No suitable audio format found.</string>
+    <string name="error_fetching_formats">Error fetching formats: %s</string>
+    <string name="error_unexpected">Unexpected error: %s</string>
+    <string name="status_download_added_to_queue">Download added to queue.</string>
+    <string name="toast_download_started">Download started!</string>
+    <string name="toast_failure">Failure: %s</string>
+
+    <string name="button_cancel">Cancel</string>
+    <string name="button_open_file">Play</string>
+    <string name="button_share_file">Share</string>
+    <string name="button_copy_title">Copy</string>
+    <string name="button_delete_file">Delete</string>
+    <string name="toast_file_not_found">File not found: %s</string>
+    <string name="dialog_share_video_via">Share video via</string>
+    <string name="toast_copy_title_success">Title copied!</string>
+    <string name="status_completed">COMPLETED</string>
+    <string name="empty_history_message">Nothing here yet</string>
+
+    <string name="action_languages">Languages</string>
+    <string name="action_about_update">About / Update</string>
+    <string name="dialog_about_title">About VGet Pro</string>
+    <string name="app_version">Version 2.0.15</string>
+    <string name="about_description">Developed to download videos with high quality and social media optimization.</string>
+    <string name="button_check_update">Check Update</string>
+    <string name="button_close">Close</string>
+
+    <string name="about_developer">Powered by Diego Luis 2019/2026</string>
+    <string name="about_github">https://alientools.github.io/</string>
+    <string name="about_email">dl02071988@gmail.com</string>
+
+    <string name="status_downloading">Downloading…</string>
+    <string name="status_download_complete">Download complete: %s</string>
+    <string name="toast_download_successful">Download successful! Saved to: %s</string>
+    <string name="label_fast_download">Fast download (Original)</string>
+    <string name="status_optimizing">Optimizing...</string>
+    <string name="status_merging">Merging video and audio...</string>
+    <string name="toast_file_deleted">File deleted!</string>
+    <string name="error_delete_file">Could not delete file.</string>
+
+    <!-- Python Labels Keys -->
+    <string name="label_best_quality">Best Quality (MP4)</string>
+    <string name="label_manual_video">Download Video (Manual)</string>
+    <string name="label_manual_photo">Download Photo (Original)</string>
+</resources>

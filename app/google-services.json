@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "972791364636",
+    "project_id": "vget-baee3",
+    "storage_bucket": "vget-baee3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:972791364636:android:adbaea15786ba04c45f3d9",
+        "android_client_info": {
+          "package_name": "com.ns1.vget"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCtIdlJOlJ36oH9slrjDsWs5UL3kK9QnU8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
