@@ -12,22 +12,14 @@ android {
 
     signingConfigs {
         create("release") {
-            // Keystore NS1 (mesma chave usada nos APKs já publicados).
-            // A senha vem de arquivo fora do repo (~/.ns1/release-keystore.pw),
-            // pra não ficar versionada no código.
-            val pwFile = File(System.getProperty("user.home"), ".ns1/release-keystore.pw")
-            if (pwFile.exists()) {
-                storeFile = File(System.getProperty("user.home"), ".ns1/ns1-release.jks")
-                storePassword = pwFile.readText().trim()
-                keyAlias = "ns1"
-                keyPassword = storePassword
-            } else {
-                // Fallback: keystore de debug (senão o arquivo de senha existir)
-                keyAlias = "androiddebugkey"
-                keyPassword = "android"
-                storeFile = file("/home/diego/.android/debug.keystore")
-                storePassword = "android"
-            }
+            // Keystore NS1 de upload: chave RSA original + certificado de upload da Play (SHA1 81:E2:6B...)
+            // Senha de NS1_KEYSTORE_PW ou fallback ~/.ns1/keystore.pw (nunca no repo).
+            storeFile = file(System.getProperty("user.home") + "/.ns1/ns1-upload.p12")
+            storePassword = System.getenv("NS1_KEYSTORE_PW")
+                ?: File(System.getProperty("user.home"), ".ns1/keystore.pw").takeIf { it.exists() }?.readText()?.trim()
+            keyAlias = "ns1"
+            keyPassword = storePassword
+            storeType = "PKCS12"
         }
     }
 
